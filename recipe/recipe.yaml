@@ -23,7 +23,6 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - setuptools
     - zope.interface >=4.0.2
     - zope.schema >=4.2.2
     - zope.proxy >=4.0.1
